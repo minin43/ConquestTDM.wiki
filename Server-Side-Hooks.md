@@ -1,8 +1,5 @@
 # Server-Side Hooks Only
 
-### Overview
-This page is directed at developers who want to edit the gamemode for their server in some manner. If you feel any hook is missing and should be added, open an issue in the Issues tab.
-
 ***
 
 ![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/0/0d/NewerShared.png) Shared
