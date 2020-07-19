@@ -1,3 +1,13 @@
+### Overview
+_This page is directed at developers who want to edit the gamemode for their server in some manner. If you feel any hook is missing and should be added, open an issue in the Issues tab.
+
+***
+
+![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/0/0d/NewerShared.png) Shared
+
+![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/9/9f/NewerServer.png) Server-only
+
+![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/9/90/NewerClient.png) Client
     OnPlayerSound
         - Called before a player will make any form of callout (such as a damage grunt, death grunt, calling reload, etc)
         - Returning true will prevent any sound from playing
