@@ -1,5 +1,7 @@
 Insert any custom server-side code in this file here, for easy transfer on gamemode updates
+
     OnPlayerSound
+
         - Called before a player will make any form of callout (such as a damage grunt, death grunt, calling reload, etc)
         - Returning true will prevent any sound from playing
         - Has two args:
