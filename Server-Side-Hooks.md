@@ -5,9 +5,11 @@
 Called before a player will make any form of callout (such as a damage grunt, death grunt, calling reload, etc). Returning true will prevent any sound from playing. *format* will be: selfDeath, selfDamage, teamDeath, enemyDeath, selfReload, selfSpawn, selfGrenade, or selfStep
 
 - **KillFeedStandard**(Attacker att, Victim vic)
+
 Called when a player kills another player, gives *att* standard kill points. Returning true will prevent any points from being given (but still gives the player the kill) and the killfeed from displaying. Loads more variants of KillFeed\_ hooks can be found in sv\_feed.lua, all can be disabled as desired
 
 - **LoadMapFlags**(String mapname)
+
 Called as the gamemode loads the map's flag data, if it exists. Returning a table containing flag info (as seen in sv\_flags.lua) will load that table's values, otherwise it loads the gamemode's default flag data.
 
 - **SpawnCustomMapProps**()
