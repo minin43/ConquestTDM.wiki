@@ -38,3 +38,11 @@ Called after a player receives their kit. Has no return.
 
 - **PostGivePlayerLoadout**(Player _ply_)
 Called after a player receives their full loadout (their kit, their model, any ammo, and all extra functions are ran on them). Has no return.
+
+- **FinishTeamSetup**()
+
+Called after the gamemode has set up team information (name & color). Has no return.
+
+- **PlayerLoadedIn**(Player _ply_)
+
+Called after a player has loaded into the game and their client is responding to net messages. Has no return.
