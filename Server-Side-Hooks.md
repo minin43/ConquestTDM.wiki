@@ -20,14 +20,6 @@ Called when a map attempts to load its customization file (prop deletion, prop s
 
 Called when mapvote should start (either because an RTV was called, or the game ended). Return true to disable the default mapvote. *disablerepeat* is true when a "repeat" option should be disabled, generally because an RTV vote was successful.
 
-- **PostWeaponBalancing**()
-
-Called after the weapons have had their balancing values applied. Has no return.
-
-- **PostWeaponFixing**()
-
-Called after weapon base fixes and non-balancing edits are made to weapons. Has no return.
-
 - **PostPerkLoading**(Table _perktable_)
 
 Called after perks have been loaded on the server. Has no return. *perktable* can be edited to adjust perk info.
