@@ -1,35 +1,19 @@
 # Server-Side Hooks Only
 
-***
+- **OnPlayerSound**(Player ply, String format)
 
-![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/0/0d/NewerShared.png) Shared
+Called before a player will make any form of callout (such as a damage grunt, death grunt, calling reload, etc). Returning true will prevent any sound from playing. *format* will be: selfDeath, selfDamage, teamDeath, enemyDeath, selfReload, selfSpawn, selfGrenade, or selfStep
 
-![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/9/9f/NewerServer.png) Server-only
+- **KillFeedStandard**(Attacker att, Victim vic)
+Called when a player kills another player, gives *att* standard kill points. Returning true will prevent any points from being given (but still gives the player the kill) and the killfeed from displaying. Loads more variants of KillFeed\_ hooks can be found in sv\_feed.lua, all can be disabled as desired
 
-![](https://maurits.tv/data/garrysmod/wiki/wiki.garrysmod.com/images/9/90/NewerClient.png) Client
-    OnPlayerSound
-        - Called before a player will make any form of callout (such as a damage grunt, death grunt, calling reload, etc)
-        - Returning true will prevent any sound from playing
-        - Has two args:
-            1. Player - entity - the player about to make the sound
-            2. Sound Type - string - the sound type about to be played, this will be either: selfDeath, selfDamage, teamDeath, enemyDeath, selfReload,
-                            selfSpawn, selfGrenade, or selfStep
-    KillFeedStandard
-        - Called when a player kills another player
-        - Returning true will prevent any points from being given (but still gives the player the kill) and the killfeed from displaying
-        - Has two args:
-            1. Player Attacker - entity - the player who earned the kill
-            2. Player Victim - entity - the player who died
-        * Loads more variants of KillFeed_ hooks can be found in sv_feed.lua, all can be disabled as desired
-    LoadMapFlags
-        - Called as the gamemode loads the map's flags
-        - Returning a table containing flag info (as seen in sv_flags.lua) will load that table's values, otherwise it loads the gamemode's default flags
-        - Has one arg:
-            1. Map Name - string - name of the map currently loaded
-    SpawnCustomMapProps
-        - Called when a map attempts to load its customization file (prop deletion, prop spawning, invisible walls) if it has one
-        - Return true to disable customized maps
-        - Has no args
+- **LoadMapFlags**(String mapname)
+Called as the gamemode loads the map's flag data, if it exists. Returning a table containing flag info (as seen in sv\_flags.lua) will load that table's values, otherwise it loads the gamemode's default flag data.
+
+- **SpawnCustomMapProps**()
+
+Called when a map attempts to load its customization file (prop deletion, prop spawning, invisible walls) if it has one. Return true to disable customized maps.
+
     StartMapvote
         - Called when mapvote should start (either because an RTV was called, or the game ended)
         - Return true to disable the default mapvote
